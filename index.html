@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de la vida</title>
+    <link href="Style.css" rel="Stylesheet">
+</head>
+<body>
+    <header>
+        <h1 class="titulo">Juego de la Vida</h1>
+    </header>
+    <div id="miCantidad" class="modal">
+        <div class="modal-contenido">
+        <span class="cerrar">&times;</span>
+        <h2>Empecemos el Juego</h2>
+        <div class="Cantidad-contenido">
+            <form id="Cantidad">  
+                <p>Indicanos de cuanto deseas el tamaño de tu tablero</p>
+                <label> <h5>Altura:</h5>
+                    <input id="AlturaCantidad" type="number" placeholder="Ingresa una altura"/>
+                </label>
+                <label><h5>Base:</h5>
+                    <input id="BaseCantidad" type="number" placeholder="Ingresa una base"/>
+                </label>
+            </form>  
+        </div>
+        <button id="EmpezarButton"class="EmpezarButton">Empezar</button>
+    </div>
+</div>
+    <div class="cuerpo">
+        <div class="Botones">
+            <h3 id="Tamañotablero"></h3>
+        </div>
+        <div id="tablero"></div>
+        <div class="Botones">
+            <button id="Comenzar">Start</button>
+            <button id="Detener">Stop</button>
+            <button id="Avanzar">Next</button>
+            <button id="Limpiartablero">Limpiar</button>
+            <button id="BorrarTablero">Borrar</button>
+
+        </div>
+    </div>
+    <script src="Juego.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+header{
+    height: 60px;
+    background-color: #6950a1;
+    color:#eee3e3;   
+    display: flex;
+    justify-content: center; 
+    align-items: center;   
+    margin:0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+body{
+    width: 100%;
+    height: 100%;
+    margin:0;
+    padding:0;
+    background-color: #2b2b2ba8;
+}
+.modal {
+    display: none; /* Oculto por defecto */
+    position: fixed;
+    z-index: 1;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.5);
+}
+.modal-contenido {
+    background-color: #ffffff;
+    margin: 5% auto;
+    padding: 20px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 0 10px #000;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+}
+.Cantidad-contenido{
+    position:relative;
+    text-align: left;
+}
+h5{
+    margin: 5px;
+}
+h3{
+    margin: 5px;
+    color: #ffffff;
+}
+input{
+    box-shadow: 0 0 2px #8d8c8c;
+    border-radius: 4px;
+    height:20px;
+    width: 300px;
+}
+.EmpezarButton{
+    margin: 10px;
+}
+.cerrar {
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+}
+.cuerpo{
+    display: flex;
+    justify-content: center; /* Centrado horizontal */
+    align-items: center;     /* Centrado vertical */
+    height: 100vh;
+    flex-direction:column;
+}
+#tablero {
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.0625rem;
+    width: 90%;
+    height: 37.5rem;
+     
+}
+.celda {
+    margin: 0;
+    padding: 0;
+    background-color: #d8d8d8;
+    border: 0.0625rem solid #999;
+}
+.Botones{
+    width: 100%;
+    margin-top:10px;
+    text-align: center;
+    align-items: center;
+    align-content: center;
+
+}
